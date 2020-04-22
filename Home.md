@@ -1,4 +1,4 @@
 Welcome to the PCFControls wiki!
 
-* How to install the solution ?
+* [How to install the solution ?](https://github.com/carfup/PCFControls/wiki/How-to-install-the-PCFControls-solution-%3F)
 * How to use your PCF control in the form ?
